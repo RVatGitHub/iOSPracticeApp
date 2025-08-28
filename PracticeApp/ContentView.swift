@@ -9,14 +9,14 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack(spacing: 8) {
-            Text("adsfasdflasdjflkjasdjflkasdjflkjasdjfladsjlkfjasdlkfasdfasdfasdfl alsdjflasdf  alksdjfklasdf l lklkasjf  lasjflajsfd lasjf aslfjl asd fas flsdflsjflksf  asldfjasldjf ")
-                .padding(20)
-                .truncationMode(.center)
-                
-            Spacer()
-        }
-        .padding()
+        Color(.red).frame(width: 300, height: 300)
+            .cornerRadius(20)
+            .overlay(Color(red:1, green:1, blue: 1, opacity: 0.2))
+        Text("Hello, World!")
+            .font(.largeTitle)
+            .padding(20)
+            .background(.blue)
+            .foregroundStyle(.red)
     }
 }
 
